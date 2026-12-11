@@ -1,0 +1,36 @@
+# Environment files and local credentials
+.env
+.env.*
+!.env.example
+secrets.h
+!secrets.example.h
+
+# Dependencies
+vendor/
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Local editor tasks contain machine-specific paths
+.vscode/tasks.json
+
+# Temporary files and caches
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.cache/
+.vite/
+.phpunit.cache/
+.phpunit.result.cache
+__pycache__/
+*.py[cod]
+
+# Operating system files
+.DS_Store
+Thumbs.db
+ehthumbs.db

@@ -1,0 +1,9 @@
+#pragma once
+
+#define PAEC_WIFI_SSID ""
+#define PAEC_WIFI_PASSWORD ""
+#define PAEC_API_BASE_URL ""
+#define PAEC_DEVICE_TOKEN ""
+
+#define PAEC_SEND_INTERVAL_MS 5000UL
+#define PAEC_WIFI_TIMEOUT_MS 15000UL

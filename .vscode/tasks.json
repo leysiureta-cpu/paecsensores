@@ -1,0 +1,36 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "PAEC: Laravel API",
+			"type": "shell",
+			"command": "php",
+			"args": [
+				"C:\\Users\\admin\\Downloads\\Paec 501 3 parcial\\backend\\artisan",
+				"serve",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8000"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "PAEC: Vite frontend",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"--prefix",
+				"C:\\Users\\admin\\Downloads\\Paec 501 3 parcial\\frontend",
+				"run",
+				"dev",
+				"--",
+				"--host",
+				"localhost",
+				"--port",
+				"5173"
+			],
+			"isBackground": true
+		}
+	]
+}
